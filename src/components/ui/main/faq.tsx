@@ -35,7 +35,6 @@ const faqData = [
     },
 ];
 
-// Motion variants for section + accordion items
 const sectionVariants: Variants = {
     hidden: { opacity: 0, y: 40 },
     visible: {
@@ -61,7 +60,7 @@ export default function FAQSection() {
             variants={sectionVariants}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true, amount: 0.3 }} // triggers when 30% in view
+            viewport={{ once: true, amount: 0.3 }}
         >
             <motion.div
                 className="flex flex-col items-start justify-center gap-3.5 w-full lg:w-2/5"

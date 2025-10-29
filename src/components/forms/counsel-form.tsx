@@ -27,6 +27,7 @@ import {
 import { Checkbox } from "../ui/checkbox";
 import { Label } from "../ui/label";
 import { Textarea } from "../ui/textarea";
+import { toast } from "sonner";
 
 export default function CounselForm() {
     const form = useForm<z.infer<typeof CounselSchema>>({
@@ -42,6 +43,7 @@ export default function CounselForm() {
 
     const onSubmit = async (formData: CounselFormData) => {
         console.log("فرم ارسال شد:", formData);
+        toast.success("فرم ارسال شد.");
         await new Promise((r) => setTimeout(r, 2000));
     };
 

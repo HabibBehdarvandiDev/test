@@ -7,7 +7,7 @@ import { Card, CardContent } from "../card";
 export default function CounselSection() {
     return (
         <section className="container mx-auto flex flex-col gap-6 items-center justify-start overflow-hidden">
-            {/* Header */}
+
             <motion.div
                 className="flex flex-col items-center justify-between text-center gap-4 p-3"
                 initial={{ opacity: 0, x: 50 }}
@@ -36,7 +36,7 @@ export default function CounselSection() {
                 </motion.p>
             </motion.div>
 
-            {/* Form Card */}
+
             <motion.div
                 initial={{ opacity: 0, y: 60 }}
                 whileInView={{ opacity: 1, y: 0 }}

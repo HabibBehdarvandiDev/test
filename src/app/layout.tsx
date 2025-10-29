@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Vazirmatn } from "next/font/google";
 import "./globals.css";
+import { Toaster } from "@/components/ui/sonner";
 
 const VazirFont = Vazirmatn({
     weight: ["300", "400", "500", "600", "700"],
@@ -21,6 +22,7 @@ export default function RootLayout({
         <html lang="fa" dir="rtl">
             <body className={`${VazirFont.className} antialiased bg-background overflow-x-clip`}>
                 {children}
+                <Toaster />
             </body>
         </html>
     );
