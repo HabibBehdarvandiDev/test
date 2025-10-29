@@ -18,8 +18,8 @@ export default function RootLayout({
     children: React.ReactNode;
 }>) {
     return (
-        <html lang="en">
-            <body className={`${VazirFont.className} antialiased`}>
+        <html lang="fa" dir="rtl">
+            <body className={`${VazirFont.className} antialiased bg-background`}>
                 {children}
             </body>
         </html>
