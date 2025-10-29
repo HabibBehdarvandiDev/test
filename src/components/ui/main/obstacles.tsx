@@ -1,12 +1,13 @@
 "use client";
 import { Obstacles } from "@/config/obstacles";
+import { motion } from "framer-motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import "swiper/css";
 import "swiper/css/navigation";
 import { Autoplay, Navigation } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
-import ObstacleCard from "../shared/obstacle-card";
 import { Button } from "../button";
+import ObstacleCard from "../shared/obstacle-card";
 
 export default function ObstaclesSection() {
     return (
@@ -18,7 +19,20 @@ export default function ObstaclesSection() {
                 </h2>
             </div>
 
-            <div className="relative w-full z-10 container mx-auto">
+            <motion.div
+                className="relative w-full z-10 container mx-auto"
+                initial={{ opacity: 0, scale: 0.8, y: 40 }}
+                whileInView={{
+                    opacity: 1,
+                    scale: 1,
+                    y: 0,
+                    transition: {
+                        duration: 0.7,
+                        ease: [0.25, 0.1, 0.25, 1],
+                    },
+                }}
+                viewport={{ once: true, amount: 0.3 }}
+            >
                 <Swiper
                     modules={[Navigation, Autoplay]}
                     spaceBetween={24}
@@ -62,7 +76,7 @@ export default function ObstaclesSection() {
                 >
                     <ChevronRight className="w-6 h-6 text-gray-900" />
                 </Button>
-            </div>
+            </motion.div>
         </section>
     );
 }
