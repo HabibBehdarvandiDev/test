@@ -9,7 +9,7 @@ import MobileMenu from "./mobile-menu";
 export default function MainHeader() {
     const path = usePathname();
     return (
-        <header className="flex justify-between align-middle items-center p-5">
+        <header className="flex justify-between align-middle items-center p-5  container mx-auto">
             <div className="flex items-center justify-around gap-2">
                 <div className="block lg:hidden">
                     <MobileMenu />
