@@ -3,8 +3,8 @@ import { Card, CardContent } from "../card";
 
 export default function CounselSection() {
     return (
-        <section className="container mx-auto p-5 flex flex-col gap-6 items-center justify-start">
-            <div className="flex flex-col items-center justify-between text-center gap-4">
+        <section className="container mx-auto flex flex-col gap-6 items-center justify-start">
+            <div className="flex flex-col items-center justify-between text-center gap-4 p-3">
                 <h2 className="text-2xl font-semibold text-foreground">
                     فرم دریافت مشاوره
                 </h2>

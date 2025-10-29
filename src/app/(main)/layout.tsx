@@ -7,7 +7,7 @@ export default function MainLayout({
     children: React.ReactNode;
 }) {
     return (
-        <main className="w-dvw h-full flex flex-col">
+        <main className="w-dvw h-full flex flex-col items-center justify-start">
             <MainHeader />
             {children}
         </main>
