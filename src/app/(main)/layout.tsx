@@ -7,7 +7,7 @@ export default function MainLayout({
     children: React.ReactNode;
 }) {
     return (
-        <main className="w-dvw h-dvh overflow-clip flex flex-col">
+        <main className="w-dvw h-full flex flex-col">
             <MainHeader />
             {children}
         </main>
